@@ -1,0 +1,8 @@
+ORG 0000H
+MOV 30H, #50H
+MOV 50H, #45H
+       
+MOV A, 30H
+MOV 40H, A
+SJMP $
+END
